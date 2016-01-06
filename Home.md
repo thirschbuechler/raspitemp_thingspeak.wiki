@@ -1,3 +1,4 @@
 Welcome to the raspitemp_thingspeak wiki!
 
-You may want to look at [Installation](https://github.com/thirschbuechler/raspitemp_thingspeak/wiki/Installation)
+You may be interested in [Installation](https://github.com/thirschbuechler/raspitemp_thingspeak/wiki/Installation).
+If you're looking for a screenshot, goto "Code" and download `webinterface_screenie.png`.
