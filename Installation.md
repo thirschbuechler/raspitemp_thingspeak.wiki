@@ -2,6 +2,7 @@
 * a Raspberri Pi
 * some DS18B20, DHT22 and/or DHT11 sensors
 * adafruit's DS18B20 binary and/or DHTxx binary from their site
+(If you youse dht11 sensors, don't change the filenames to dht22, it will still work. Only do what's described below)
 
 So, let's get started!
 
@@ -31,7 +32,13 @@ Nodes[0][3]=fieldj for humitity
 Nodes[0][4]=0 (logging number has to be 0 at start)
 
 ##Test
-For testing, you may
+For testing, you may type
+`sudo python dht22.py` or
+`sudo python ds18b20.py`, depending on the sensor. (If it says "file not found" include the full path to the file, i.e. `sudo python /home/username/bin/ds18b20.py`
+
+If all goes right you see absolutely nothing, apart from some activity on your Thingspeak-channel in your webbrowser. You may open another terminal and goto the subfolder "logs" and open `tail -F ds18b20.out -F dht22.out` to trace errors (use a capital "-F" !!).
 
 ##Automatic Start and Watchdogs
 
+
+##Webinterface
