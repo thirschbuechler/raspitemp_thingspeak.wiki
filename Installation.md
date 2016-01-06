@@ -21,12 +21,12 @@ Now, you need to look through all Python (.py) files:
 ##How initializations work
 (It is documented in the files, but i'll give you a short explanation anyways)
 
-each ds18b20 needs this block (replace x with actual number, starting at 0)
+each ds18b20 needs this block (replace x with actual number, starting at 0):
 fails[x]=0  
 sensors[x]=fieldnumber  
 where fails is for logging purpuses and the fieldnumber states which field of your channel it goes to (the name is irellevant)
 
-each dht22 needs one of these  
+each dht22 needs one of these "arrays":
 Nodes[0][0]=sensortype (11 or 22)  
 Nodes[0][1]=SPI or GPIO-Pin  
 Nodes[0][2]=fieldi for temperature  
@@ -58,4 +58,19 @@ then save and reboot to see whether it actually works (as described in the "Test
 ##Webinterface
 
 Now, as the scripts has been set up, let's get to the Webinterface.
+
 You can try it out even without doing the last steps, just open the file `Temp.html` from the folder "raspiwebgui" (the Demo-data is garbage, tough) or look at "webinterface_screenie.png".
+
+So, for getting your data you have to change the API-Key in `Temp.html` and `tempr.html`.
+If you want to have the fancy gauges, too, you have to create a iobridge account fist.
+Then, for each gauge you have pipe its Thingspeak-field into a Iobridge-widget, get the html-code and place it in `Temp.html`, the commented-out templates are, which look something like `<!!iobridge ...>`
+
+##Enjoy
+
+Hopefully, you've set everything up and it runs kinda stable.
+
+If you have any generic linux questions, please try to google first, and if for an hour or so you find nothing then post it on stackexchange.com, i.e. [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com/).
+
+Nevertheless, i'll be happy to respond to specific questions.
+
+Cheers.
