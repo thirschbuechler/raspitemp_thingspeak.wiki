@@ -3,6 +3,8 @@
 * some DS18B20, DHT22 and/or DHT11 sensors
 * adafruit's DS18B20 binary and/or DHTxx binary from their site
 (If you youse dht11 sensors, don't change the filenames to dht22, it will still work. Only do what's described below)
+* Watch out, Linux takes upper/lower case very seriously! (i.e. "Dht22.py" is not "dht22.py")
+* program/script code may contain swearing
 
 So, let's get started!
 
@@ -36,9 +38,24 @@ For testing, you may type
 `sudo python dht22.py` or
 `sudo python ds18b20.py`, depending on the sensor. (If it says "file not found" include the full path to the file, i.e. `sudo python /home/username/bin/ds18b20.py`
 
-If all goes right you see absolutely nothing, apart from some activity on your Thingspeak-channel in your webbrowser. You may open another terminal and goto the subfolder "logs" and open `tail -F ds18b20.out -F dht22.out` to trace errors (use a capital "-F" !!).
+If all goes right you see absolutely nothing, apart from some activity on your Thingspeak-channel in your webbrowser. You may open another terminal and goto the subfolder "logs" and open `tail -F ds18b20.out -F dht22.out` to trace errors (use a capital "-F" !!) or i.e. use Notepad++ over samba and its "monitoring"-plugin.
 
 ##Automatic Start and Watchdogs
 
+To automatically start both sensor-systems on boot and add
+`crontab -e` and input
+
+    #Start the Sensorystem on boot
+    @reboot /home/username/bin/T-dog.sh
+    @reboot /home/username/bin/T-dog2.sh
+
+    #unleash the hounds every 15min
+    */15 * * * * /home/username/bin/T-dog.sh
+    */15 * * * * /home/username/bin/T-dog2.sh
+
+then save and reboot to see whether it actually works (as described in the "Test"-section).
 
 ##Webinterface
+
+Now, as the scripts has been set up, let's get to the Webinterface.
+You can try it out even without doing the last steps, just open the file `Temp.html` from the folder "raspiwebgui" (the Demo-data is garbage, tough) or look at "webinterface_screenie.png".
