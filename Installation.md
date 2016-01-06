@@ -65,12 +65,18 @@ So, for getting your data you have to change the API-Key in `Temp.html` and `tem
 If you want to have the fancy gauges, too, you have to create a iobridge account fist.
 Then, for each gauge you have pipe its Thingspeak-field into a Iobridge-widget, get the html-code and place it in `Temp.html`, the commented-out templates are, which look something like `<!!iobridge ...>`
 
+You may send the webgui-folder to someone else, but remember he can read it as long as you don't change the "read"-key of your Thingspeak-account!
+Alternatively, one may keep it on the local computer, or set up a Webserver.
+Google "Raspberri Pi Webserver" for more information.
+After having set up the server, put the folder inside the www directory, probably fix permissions of all files so the webserver is allowed to open them, and access the page via `\\serverip\raspiwebgui\Temp.html`.
+
+Or, you could put it on a Usbdrive, stick that into your router, and "share" the drive (as i do, because the Raspi did this slower than my router. I look at the charts via `ftp:\\serverip\share_1\raspiwebgui\Temp.html`).
 ##Enjoy
 
 Hopefully, you've set everything up and it runs kinda stable.
 
 If you have any generic linux questions, please try to google first, and if for an hour or so you find nothing then post it on stackexchange.com, i.e. [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com/).
 
-Nevertheless, i'll be happy to respond to specific questions.
+Nevertheless, i'll be happy to respond to specific questions if i have time and to hear from anyone who has successfuly set up his sensorstation using my scripts;)
 
 Cheers.
