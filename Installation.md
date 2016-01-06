@@ -68,9 +68,9 @@ Then, for each gauge you have pipe its Thingspeak-field into a Iobridge-widget, 
 You may send the webgui-folder to someone else, but remember he can read it as long as you don't change the "read"-key of your Thingspeak-account!
 Alternatively, one may keep it on the local computer, or set up a Webserver.
 Google "Raspberri Pi Webserver" for more information.
-After having set up the server, put the folder inside the www directory, probably fix permissions of all files so the webserver is allowed to open them, and access the page via `\\serverip\raspiwebgui\Temp.html`.
+After having set up the server, put the folder inside the www directory, probably fix permissions of all files so the webserver is allowed to open them, and access the page via `//serverip/raspiwebgui/Temp.html`.
 
-Or, you could put it on a Usbdrive, stick that into your router, and "share" the drive (as i do, because the Raspi did this slower than my router. I look at the charts via `ftp:\\serverip\share_1\raspiwebgui\Temp.html`).
+Or, you could put it on a Usbdrive, stick that into your router, and "share" the drive (as i do, because the Raspi did this slower than my router. I look at the charts via `ftp://serverip/share_1/raspiwebgui/Temp.html`).
 ##Enjoy
 
 Hopefully, you've set everything up and it runs kinda stable.
