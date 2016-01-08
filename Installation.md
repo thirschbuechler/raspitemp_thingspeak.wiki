@@ -4,7 +4,7 @@
 * adafruit's DS18B20 binary and/or DHTxx binary from their site
 
 Watch out
-* If you youse dht11 sensors, don't change the filenames to dht22, it will still work. Only do what's described below
+* If you use dht11 sensors, don't change the filenames to dht22, it will still work. Only do what's described below
 * Linux takes upper/lower case very seriously! (i.e. "Dht22.py" is not "dht22.py")
 * note that on the Raspberry Pi i have found the GPIO DHT22 to be highly unstable, so i can't recommend using multiple DHT22 sensors using GPIO, so only a single one can be used over SPI
 * The more the Raspi has to do (i.e. webserver, downloading etc.), the less stable this will become
