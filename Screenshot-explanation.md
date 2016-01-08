@@ -1,0 +1,5 @@
+Below, you can see the screenshot. At some time, i may add more information, but you can just download the folder `raspiwebgui` and open `Temp.html` to play around a litte yourself (the data there is rubbish, tough, and there are no test gauges because iobridges registration is down at the moment)
+
+[![here goes the screenshot](https://github.com/thirschbuechler/raspitemp_thingspeak/blob/master/webinterface_screenie.png)](https://github.com/thirschbuechler/raspitemp_thingspeak/blob/master/webinterface_screenie.png)
+
+When you hover over the lines, the values are displayed. In the upper right corner of the chart-area you can export the shown selection to csv/cls, or as picture etc (unfortunately, the csv/xls export seems to go nuts when multiple channels are present, and doesn't export all fields anymore, afaik)
