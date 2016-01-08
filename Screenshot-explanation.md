@@ -1,4 +1,4 @@
-Below, you can see the screenshot. At some time, i may add more information, but you can just download the folder `raspiwebgui` and open `Temp.html` to play around a litte yourself (the data there is rubbish, tough, and there are no test gauges because iobridges registration is down at the moment)
+Below, you can see the screenshot (higher resolution and magnification available via downlading it to i.e. your desktop). At some time, i may add more information, but you can just download the folder `raspiwebgui` and open `Temp.html` to play around a litte yourself (the data there is rubbish, tough, and there are no test gauges because iobridges registration is down at the moment)
 
 [![here goes the screenshot](https://github.com/thirschbuechler/raspitemp_thingspeak/blob/master/webinterface_screenie.png)](https://github.com/thirschbuechler/raspitemp_thingspeak/blob/master/webinterface_screenie.png)
 
