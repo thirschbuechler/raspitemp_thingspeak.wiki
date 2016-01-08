@@ -42,6 +42,8 @@ For testing, you may type
 `sudo python dht22.py` or
 `sudo python ds18b20.py`, depending on the sensor. (If it says "file not found" include the full path to the file, i.e. `sudo python /home/username/bin/ds18b20.py`
 
+In case it won't work, you may have to `chmod +X filename` all files (which makes them executable).
+
 If all goes right you see absolutely nothing, apart from some activity on your Thingspeak-channel in your webbrowser. You may open another terminal and goto the subfolder "logs" and open `tail -F ds18b20.out -F dht22.out` to trace errors (use a capital "-F" !!) or i.e. use Notepad++ over samba and its "monitoring"-plugin.
 
 ##Automatic Start and Watchdogs
