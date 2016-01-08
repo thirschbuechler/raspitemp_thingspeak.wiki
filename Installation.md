@@ -77,6 +77,14 @@ Google "Raspberri Pi Webserver" for more information.
 After having set up the server, put the folder inside the www directory, probably fix permissions of all files so the webserver is allowed to open them, and access the page via `//serverip/raspiwebgui/Temp.html`.
 
 Or, you could put it on a Usbdrive, stick that into your router, and "share" the drive (as i do, because the Raspi did this slower than my router. I look at the charts via `ftp://serverip/share_1/raspiwebgui/Temp.html`).
+##Debugging and Maintainance
+The scripts are configured to automatically create logs, see section "Test".
+
+Unless you have a constant error state (i.e. no internet for quite some time), the files shouldn't get too big (as repeating sensor errors, i.e. a disconnected sensor, will quit logging after 5 times in a row, but will restart if the device comes online again).
+Anyway, you may want to delete old logfiles after some time, right now there's no automatic deletion setup.
+
+Also, there's an example log between the files `example_log.out`.
+
 ##Enjoy
 
 Hopefully, you've set everything up and it runs kinda stable.
