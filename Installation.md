@@ -81,7 +81,7 @@ Or, you could put it on a Usbdrive, stick that into your router, and "share" the
 
 Hopefully, you've set everything up and it runs kinda stable.
 
-If you have any generic linux questions, please try to google first, and if for an hour or so you find nothing then post it on stackexchange.com, i.e. [raspberrypi.stackexchange.com](http://raspberrypi.stackexchange.com/).
+If you have any generic linux questions, please try to google first, and if you find nothing then post it on stackexchange.com and/or ask/tell me if you think it's installation relevant.
 
 Nevertheless, i'll be happy to respond to specific questions if i have time and to hear from anyone who has successfuly set up his sensorstation using my scripts;)
 
