@@ -2,6 +2,7 @@
 * a Raspberri Pi
 * some DS18B20, DHT22 and/or DHT11 sensors
 * adafruit's [DS18B20](https://learn.adafruit.com/adafruits-raspberry-pi-lesson-11-ds18b20-temperature-sensing) binary and/or [DHT](https://learn.adafruit.com/dht-humidity-sensing-on-raspberry-pi-with-gdocs-logging/software-install-updated) binary from their site
+* [enable 1-wire bus](https://www.raspberrypi.org/forums/viewtopic.php?f=44&t=145200)
 
 Watch out
 * If you use dht11 sensors, don't change the filenames to dht22, it will still work. Only do what's described below
